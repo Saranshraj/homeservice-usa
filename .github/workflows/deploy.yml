@@ -4,6 +4,11 @@ on:
   push:
     branches: [master]
   workflow_dispatch:
+    inputs:
+      indexnow_all:
+        description: "Also submit every sitemap URL to IndexNow (Bing and others)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -48,3 +53,28 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Checkout (for IndexNow)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node (for IndexNow)
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Tells Bing and other IndexNow search engines about new or changed pages.
+      # Never fails the deploy: a search engine hiccup must not turn the site build red.
+      - name: Notify IndexNow
+        continue-on-error: true
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          INDEXNOW_ALL: ${{ inputs.indexnow_all }}
+        run: |
+          sleep 30
+          if [ "$INDEXNOW_ALL" = "true" ]; then
+            node scripts/indexnow.mjs --all
+          else
+            node scripts/indexnow.mjs --changed "$BEFORE_SHA" "$GITHUB_SHA"
+          fi
