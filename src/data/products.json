@@ -4,37 +4,44 @@
     {
       "id": "fix-running-toilet",
       "label": "Fix a running toilet",
-      "icon": "🚽"
+      "icon": "🚽",
+      "blurb": "Flappers, fill valves and a leak test for a toilet that will not stop running."
     },
     {
       "id": "unclog-drains",
       "label": "Unclog drains and toilets",
-      "icon": "🪠"
+      "icon": "🪠",
+      "blurb": "A heavy-duty plunger for stubborn toilet clogs."
     },
     {
       "id": "water-pressure",
       "label": "Check water pressure",
-      "icon": "💧"
+      "icon": "💧",
+      "blurb": "Measure your water pressure before you call a plumber."
     },
     {
       "id": "fix-leaks-parts",
       "label": "Fix leaks and replace worn parts",
-      "icon": "🔧"
+      "icon": "🔧",
+      "blurb": "Supply lines, hoses, putty and thread seal tape for common leaks."
     },
     {
       "id": "freeze-protection",
       "label": "Protect pipes from freezing",
-      "icon": "❄️"
+      "icon": "❄️",
+      "blurb": "Faucet covers and pipe insulation for the first hard freeze."
     },
     {
       "id": "hvac-upkeep",
       "label": "Keep the AC and furnace running well",
-      "icon": "🌬️"
+      "icon": "🌬️",
+      "blurb": "Air filters in the common sizes, ready to swap."
     },
     {
       "id": "energy-temp",
       "label": "Control temperature and save energy",
-      "icon": "🌡️"
+      "icon": "🌡️",
+      "blurb": "A smart thermostat that works with your system."
     }
   ],
   "products": [

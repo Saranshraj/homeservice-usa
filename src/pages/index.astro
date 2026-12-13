@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import BlogCard from '../components/BlogCard.astro';
 import { getCollection } from 'astro:content';
+import { loadCatalog } from '../lib/products.mjs';
 
 const allPosts = await getCollection('blog');
 const latestPosts = allPosts
@@ -17,6 +18,12 @@ const services = [
   { title: 'Pest Control', description: 'Ants, termites, rodents, mosquitoes, and wildlife removal.', icon: '🐜', href: '/blog/?category=pest-control' },
   { title: 'General Repairs', description: 'Handyman services, contractors, home warranties, and insurance.', icon: '🛠️', href: '/blog/?category=homeowner-basics' },
 ];
+
+const catalog = loadCatalog();
+const catalogItems = [...catalog.items.values()];
+const productUseCases = [...catalog.useCases.values()]
+  .map((u) => ({ ...u, count: catalogItems.filter((i) => i.useCases.includes(u.id)).length }))
+  .filter((u) => u.count > 0);
 ---
 
 <BaseLayout
@@ -51,6 +58,7 @@ const services = [
         <div class="hero-cta">
           <a href="/blog/" class="btn btn-primary">Browse All Guides</a>
           <a href="/#cost-guides" class="btn btn-outline">View Cost Guides</a>
+          <a href="/recommended-products/" class="btn btn-outline">Recommended Products</a>
         </div>
         <div class="trust-badges">
           <div class="badge">
@@ -107,6 +115,28 @@ const services = [
           <p>Home warranty companies spend a lot on marketing, but thousands of homeowners report denied claims and frustrating loopholes. Here is what you actually need to know.</p>
           <a href="/blog/home-warranty-worth-it/">Get the honest answer</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products-section" id="products">
+    <div class="container">
+      <h2 class="section-title">Tools and Parts for Common Home Jobs</h2>
+      <p class="section-subtitle">Pick the job you are facing and see the parts and tools our guides point you to. We choose by use case, not by brand.</p>
+      <div class="services-grid">
+        {productUseCases.map((u) => (
+          <ServiceCard
+            title={u.label}
+            description={`${u.blurb} (${u.count} ${u.count === 1 ? 'pick' : 'picks'})`}
+            icon={u.icon}
+            href={`/recommended-products/?use=${u.id}`}
+            cta="See products"
+          />
+        ))}
+      </div>
+      <div class="section-cta">
+        <a href="/recommended-products/" class="btn btn-outline">Browse All Recommended Products</a>
+        <p class="products-note">Some product links are Amazon affiliate links. As an Amazon Associate I earn from qualifying purchases. <a href="/affiliate-disclosure/">How we choose products</a></p>
       </div>
     </div>
   </section>
@@ -171,6 +201,7 @@ const services = [
 
   .hero-cta {
     display: flex;
+    flex-wrap: wrap;
     gap: 1rem;
     margin-top: 2rem;
   }
@@ -287,6 +318,20 @@ const services = [
   .problem-card a {
     font-size: 0.9rem;
     font-weight: 600;
+  }
+
+  .products-section {
+    padding: 4rem 0;
+    background: #eff6ff;
+    border-top: 1px solid #bfdbfe;
+    border-bottom: 1px solid #bfdbfe;
+  }
+
+  .products-note {
+    margin: 1rem auto 0;
+    max-width: 560px;
+    font-size: 0.85rem;
+    color: var(--color-text-light);
   }
 
   .latest-section {

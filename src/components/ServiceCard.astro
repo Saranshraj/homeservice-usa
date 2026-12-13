@@ -4,16 +4,17 @@ interface Props {
   description: string;
   icon: string;
   href: string;
+  cta?: string;
 }
 
-const { title, description, icon, href } = Astro.props;
+const { title, description, icon, href, cta = 'Learn more' } = Astro.props;
 ---
 
 <a href={href} class="service-card">
   <span class="service-icon">{icon}</span>
   <h3>{title}</h3>
   <p>{description}</p>
-  <span class="card-link">Learn more</span>
+  <span class="card-link">{cta}</span>
 </a>
 
 <style>
