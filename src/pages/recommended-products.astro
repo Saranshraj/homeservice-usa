@@ -96,7 +96,10 @@ const categories = [...new Set(items.map((i) => i.category))].map((name) => ({
         </div>
       </div>
 
-      <p class="hub-count" id="hub-count" aria-live="polite">Showing {items.length} products</p>
+      <div class="hub-count-row" id="hub-results">
+        <p class="hub-count" id="hub-count" aria-live="polite">Showing {items.length} products</p>
+        <button type="button" class="hub-reset" id="hub-reset" hidden>Clear filters</button>
+      </div>
       <ul class="product-grid" id="product-grid" set:html={cardsHtml} />
       <p class="hub-empty" id="hub-empty" hidden>No products match those filters. Clear a filter or try a different word.</p>
 
@@ -109,6 +112,8 @@ const categories = [...new Set(items.map((i) => i.category))].map((name) => ({
   const grid = document.getElementById('product-grid');
   const cards = Array.from(grid ? grid.querySelectorAll('.product-card') : []) as HTMLElement[];
   const countEl = document.getElementById('hub-count');
+  const resultsEl = document.getElementById('hub-results');
+  const resetBtn = document.getElementById('hub-reset') as HTMLButtonElement | null;
   const emptyEl = document.getElementById('hub-empty');
   const search = document.getElementById('product-search') as HTMLInputElement | null;
   const useChips = Array.from(document.querySelectorAll('#use-chips .chip')) as HTMLButtonElement[];
@@ -136,6 +141,7 @@ const categories = [...new Set(items.map((i) => i.category))].map((name) => ({
     });
     if (countEl) countEl.textContent = 'Showing ' + shown + (shown === 1 ? ' product' : ' products');
     if (emptyEl) emptyEl.hidden = shown !== 0;
+    if (resetBtn) resetBtn.hidden = state.use === 'all' && state.cat === 'all' && !q;
     const params = new URLSearchParams();
     if (state.use !== 'all') params.set('use', state.use);
     if (state.cat !== 'all') params.set('cat', state.cat);
@@ -143,16 +149,36 @@ const categories = [...new Set(items.map((i) => i.category))].map((name) => ({
     history.replaceState(null, '', window.location.pathname + (qs ? '?' + qs : ''));
   }
 
+  // On phones the list sits far below the chips, so after a filter click we scroll the results into view.
+  function revealResults() {
+    if (!resultsEl) return;
+    const top = resultsEl.getBoundingClientRect().top;
+    if (top > window.innerHeight * 0.5 || top < 70) {
+      resultsEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
   useChips.forEach((chip) => chip.addEventListener('click', () => {
     state.use = chip.dataset.use || 'all';
     setActive(useChips, 'use', state.use);
     apply();
+    revealResults();
   }));
   catChips.forEach((chip) => chip.addEventListener('click', () => {
     state.cat = chip.dataset.cat || 'all';
     setActive(catChips, 'cat', state.cat);
     apply();
+    revealResults();
   }));
+  if (resetBtn) resetBtn.addEventListener('click', () => {
+    state.use = 'all';
+    state.cat = 'all';
+    state.q = '';
+    if (search) search.value = '';
+    setActive(useChips, 'use', 'all');
+    setActive(catChips, 'cat', 'all');
+    apply();
+  });
   if (search) search.addEventListener('input', () => { state.q = search.value; apply(); });
 
   const initial = new URLSearchParams(window.location.search);
@@ -207,10 +233,32 @@ const categories = [...new Set(items.map((i) => i.category))].map((name) => ({
     border: 1px solid var(--color-border);
     border-radius: var(--radius);
   }
-  .hub-count { margin: 1.25rem 0 0; font-size: 0.9rem; color: var(--color-text-light); }
+  .hub-count-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+    scroll-margin-top: 80px;
+  }
+  .hub-count { margin: 0; font-size: 1rem; font-weight: 700; color: var(--color-text); }
+  .hub-reset {
+    min-height: 44px;
+    padding: 0.25rem 0.5rem;
+    font: inherit;
+    font-size: 0.9rem;
+    color: var(--color-primary);
+    background: none;
+    border: 0;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .hub-reset[hidden] { display: none; }
   .hub-empty { margin-top: 1rem; color: var(--color-text-light); }
   .hub-more { margin-top: 2rem; font-size: 0.95rem; }
   @media (max-width: 768px) {
     .hub-hero h1 { font-size: 1.75rem; }
+    .chip-row { gap: 0.4rem; }
+    .chip { padding: 0.35rem 0.75rem; font-size: 0.85rem; }
   }
 </style>
