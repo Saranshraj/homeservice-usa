@@ -195,6 +195,11 @@ code {
   border-radius: var(--radius);
 }
 
+/* display:grid above would otherwise override the hidden attribute used by the hub filters */
+.product-card[hidden] {
+  display: none;
+}
+
 .product-card__icon {
   display: flex;
   align-items: center;
