@@ -1,0 +1,76 @@
+---
+interface Props {
+  // Trail after "Home". The last item is the current page.
+  items: { name: string; href: string }[];
+  // Set to false on pages that already output their own BreadcrumbList.
+  schema?: boolean;
+  narrow?: boolean;
+}
+
+const { items, schema = true, narrow = false } = Astro.props;
+const trail = [{ name: 'Home', href: '/' }, ...items];
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: trail.map((t, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: t.name,
+    item: new URL(t.href, 'https://homeservice-usa.com').href,
+  })),
+}).replace(/</g, '\\u003c');
+---
+
+<nav class:list={['crumbs', { narrow }]} aria-label="Breadcrumb">
+  <ol>
+    {trail.map((t, i) => (
+      <li>
+        {i < trail.length - 1
+          ? <a href={t.href}>{t.name}</a>
+          : <span aria-current="page">{t.name}</span>}
+      </li>
+    ))}
+  </ol>
+</nav>
+{schema && <script is:inline type="application/ld+json" set:html={jsonLd} />}
+
+<style>
+  .crumbs {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.85rem;
+  }
+  .crumbs.narrow {
+    max-width: var(--content-width);
+    padding: 0 0 1.25rem;
+  }
+  ol {
+    display: flex;
+    align-items: baseline;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+  }
+  li {
+    margin: 0;
+    padding: 0;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  li:last-child {
+    flex-shrink: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  li + li::before {
+    content: '›';
+    margin: 0 0.45rem;
+    color: var(--color-text-light);
+  }
+  a { color: var(--color-text-light); }
+  a:hover { color: var(--color-primary); }
+  span { color: var(--color-text); }
+</style>

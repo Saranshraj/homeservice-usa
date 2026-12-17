@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
 
 const cities = await getCollection('locations');
@@ -21,6 +22,7 @@ const sortedCities = cities.sort((a, b) => a.data.city.localeCompare(b.data.city
     })} />
   </Fragment>
 
+  <Breadcrumbs schema={false} items={[{ name: 'Locations', href: '/locations/' }]} />
   <section class="locations-hero">
     <div class="container">
       <h1>Home Service Guides by City</h1>

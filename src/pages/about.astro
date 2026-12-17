@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 ---
 
 <BaseLayout
   title="About HomeService USA"
   description="We built HomeService USA to give American homeowners honest, research-backed answers to their home repair and improvement questions."
 >
+  <Breadcrumbs items={[{ name: 'About', href: '/about/' }]} />
   <section class="about-hero">
     <div class="container">
       <h1>About HomeService USA</h1>

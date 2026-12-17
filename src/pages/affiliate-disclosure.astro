@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 ---
 
 <BaseLayout
   title="Affiliate Disclosure"
   description="How HomeService USA uses Amazon affiliate links, how we choose the products we list, and what we never do."
 >
+  <Breadcrumbs items={[{ name: 'Affiliate Disclosure', href: '/affiliate-disclosure/' }]} />
   <section class="policy-hero">
     <div class="container">
       <h1>Affiliate Disclosure</h1>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 
 interface Props {
   title: string;
@@ -36,6 +37,8 @@ const categoryLabels: Record<string, string> = {
   'homeowner-basics': 'Homeowner Basics',
   'home-warranty': 'Home Warranty',
   'insurance': 'Insurance',
+  'electrical': 'Electrical',
+  'pest-control': 'Pest Control',
 };
 ---
 
@@ -75,6 +78,10 @@ const categoryLabels: Record<string, string> = {
 
   <article class="blog-article">
     <div class="container">
+      <Breadcrumbs narrow items={[
+        { name: categoryLabels[category] || category, href: `/blog/?category=${category}` },
+        { name: title, href: Astro.url.pathname },
+      ]} />
       <div class="article-header">
         <div class="article-meta-top">
           <span class="category-badge">{categoryLabels[category] || category}</span>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { loadCatalog, renderCard, DISCLOSURE } from '../lib/products.mjs';
 
 const cat = loadCatalog();
@@ -52,6 +53,7 @@ const categories = [...new Set(items.map((i) => i.category))].map((name) => ({
     })} />
   </Fragment>
 
+  <Breadcrumbs schema={false} items={[{ name: 'Recommended Products', href: '/recommended-products/' }]} />
   <section class="hub-hero">
     <div class="container">
       <h1>Recommended Products for Common Home Jobs</h1>

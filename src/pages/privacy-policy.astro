@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 ---
 
 <BaseLayout
   title="Privacy Policy"
   description="What information HomeService USA collects, how Google Analytics, Google AdSense and Amazon affiliate links use cookies, and the choices you have."
 >
+  <Breadcrumbs items={[{ name: 'Privacy Policy', href: '/privacy-policy/' }]} />
   <section class="policy-hero">
     <div class="container">
       <h1>Privacy Policy</h1>
