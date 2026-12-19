@@ -160,16 +160,22 @@ const categories = [...new Set(items.map((i) => i.category))].map((name) => ({
     }
   }
 
-  useChips.forEach((chip) => chip.addEventListener('click', () => {
-    state.use = chip.dataset.use || 'all';
-    setActive(useChips, 'use', state.use);
+  // A chip click starts a fresh filter. Combining a job with an unrelated category showed zero products.
+  function pick(use: string, cat: string) {
+    state.use = use;
+    state.cat = cat;
+    state.q = '';
+    if (search) search.value = '';
+    setActive(useChips, 'use', use);
+    setActive(catChips, 'cat', cat);
     apply();
+  }
+  useChips.forEach((chip) => chip.addEventListener('click', () => {
+    pick(chip.dataset.use || 'all', 'all');
     revealResults();
   }));
   catChips.forEach((chip) => chip.addEventListener('click', () => {
-    state.cat = chip.dataset.cat || 'all';
-    setActive(catChips, 'cat', state.cat);
-    apply();
+    pick('all', chip.dataset.cat || 'all');
     revealResults();
   }));
   if (resetBtn) resetBtn.addEventListener('click', () => {
@@ -187,7 +193,7 @@ const categories = [...new Set(items.map((i) => i.category))].map((name) => ({
   const startUse = initial.get('use');
   const startCat = initial.get('cat');
   if (startUse && useChips.some((c) => c.dataset.use === startUse)) { state.use = startUse; setActive(useChips, 'use', startUse); }
-  if (startCat && catChips.some((c) => c.dataset.cat === startCat)) { state.cat = startCat; setActive(catChips, 'cat', startCat); }
+  if (state.use === 'all' && startCat && catChips.some((c) => c.dataset.cat === startCat)) { state.cat = startCat; setActive(catChips, 'cat', startCat); }
   apply();
 </script>
 
