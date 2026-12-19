@@ -5,6 +5,8 @@ pubDate: "2026-09-11"
 category: "cost-guides"
 readTime: "10 min"
 tags: ["lead paint", "lead paint removal", "lead paint testing cost", "home safety", "older homes", "abatement"]
+products: ["P101"]
+productsBefore: "Lead Paint Removal: Abatement Costs Broken Down"
 ---
 
 If your home was built before 1978, you almost certainly have lead paint somewhere inside it. A professional lead paint inspection costs **$200 to $400** for a standard single-family home, while a more thorough risk assessment runs **$300 to $500**. If testing confirms a hazard, removal (called abatement) averages **$8 to $15 per square foot**, with a whole-home project typically landing between **$10,000 and $30,000**. Encapsulation, a less invasive option, costs **$1 to $3 per square foot**. These are the real numbers, and this guide will walk you through every factor that affects them.

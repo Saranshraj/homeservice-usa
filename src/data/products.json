@@ -42,6 +42,42 @@
       "label": "Control temperature and save energy",
       "icon": "🌡️",
       "blurb": "A smart thermostat that works with your system."
+    },
+    {
+      "id": "safety-alarms",
+      "label": "Stay safe from smoke and CO",
+      "icon": "🚨",
+      "blurb": "Combination smoke and carbon monoxide alarms with long-life batteries."
+    },
+    {
+      "id": "home-testing",
+      "label": "Test for radon and lead",
+      "icon": "🧪",
+      "blurb": "First-step screening kits to use before you call a certified pro."
+    },
+    {
+      "id": "electrical-checks",
+      "label": "Check outlets safely",
+      "icon": "🔌",
+      "blurb": "Testers to check for voltage and GFCI protection."
+    },
+    {
+      "id": "water-damage",
+      "label": "Catch leaks and water damage",
+      "icon": "💦",
+      "blurb": "Leak sensors and a moisture meter to find trouble early."
+    },
+    {
+      "id": "wall-wood-repair",
+      "label": "Repair walls and rotted wood",
+      "icon": "🔨",
+      "blurb": "Small drywall repairs and hardener for soft wood."
+    },
+    {
+      "id": "dryer-vent",
+      "label": "Clean the dryer vent",
+      "icon": "🧹",
+      "blurb": "Clear lint from the vent run behind your dryer."
     }
   ],
   "products": [
@@ -269,6 +305,145 @@
       "url": "https://link.amazon/A0aTF8Ata",
       "asin": "B0DT9MC2Z9",
       "verified": "2026-11-22"
+    },
+    {
+      "id": "P033",
+      "name": "Kidde 30CUD10 Smoke and Carbon Monoxide Detector, 10-Year Battery, 2 Pack",
+      "brand": "Kidde",
+      "category": "Safety",
+      "useCases": [
+        "safety-alarms"
+      ],
+      "why": "One unit covers both smoke and carbon monoxide, with a 10-year battery. Check your state and local rules for placement and hardwiring.",
+      "url": "https://www.amazon.com/dp/B0DDWS7Z3S?tag=199708f1-20",
+      "asin": "B0DDWS7Z3S",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P034",
+      "name": "Kidde Smoke and Carbon Monoxide Combo Alarm, 10-Year Battery",
+      "brand": "Kidde",
+      "category": "Safety",
+      "useCases": [
+        "safety-alarms"
+      ],
+      "why": "A single combination alarm for adding coverage in one spot. Some homes are required to have hardwired units, so check before you swap.",
+      "url": "https://www.amazon.com/dp/B07ZHKFR85?tag=199708f1-20",
+      "asin": "B07ZHKFR85",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P037",
+      "name": "Klein Tools Voltage Tester and GFCI Outlet Tester Kit",
+      "brand": "Klein Tools",
+      "category": "Electrical",
+      "useCases": [
+        "electrical-checks"
+      ],
+      "why": "Helps you check an outlet before and after an electrician visits. It does not make wiring work safe to do yourself.",
+      "url": "https://www.amazon.com/dp/B0BS5SCNJ1?tag=199708f1-20",
+      "asin": "B0BS5SCNJ1",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P074",
+      "name": "First Alert Radon Gas Test Kit",
+      "brand": "First Alert",
+      "category": "Testing",
+      "useCases": [
+        "home-testing"
+      ],
+      "why": "A simple first screening for radon. Read the instructions and check whether a lab fee is extra.",
+      "url": "https://www.amazon.com/dp/B00002N83E?tag=199708f1-20",
+      "asin": "B00002N83E",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P075",
+      "name": "PRO-LAB Radon Test Kit",
+      "brand": "PRO-LAB",
+      "category": "Testing",
+      "useCases": [
+        "home-testing"
+      ],
+      "why": "Another lab-analyzed screening option. Check what the kit includes and whether lab fees are extra.",
+      "url": "https://www.amazon.com/dp/B08VBPGV82?tag=199708f1-20",
+      "asin": "B08VBPGV82",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P101",
+      "name": "Luxfer LeadCheck Lead Test Swabs, 2 Pack",
+      "brand": "LeadCheck",
+      "category": "Testing",
+      "useCases": [
+        "home-testing"
+      ],
+      "why": "A quick screening swab. A swab you run yourself does not replace testing by a certified lead inspector or renovator.",
+      "url": "https://link.amazon/B043aXILa",
+      "asin": "B0GNCL2TXB",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P089",
+      "name": "GoveeLife Smart Water Leak Detector 1s",
+      "brand": "GoveeLife",
+      "category": "Water damage",
+      "useCases": [
+        "water-damage"
+      ],
+      "why": "Place near the water heater, washer and sinks to hear about a leak early. Check what it needs for phone alerts.",
+      "url": "https://www.amazon.com/dp/B0DQLFC3Q6?tag=199708f1-20",
+      "asin": "B0DQLFC3Q6",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P069",
+      "name": "General Tools MMD4E Moisture Meter",
+      "brand": "General Tools",
+      "category": "Water damage",
+      "useCases": [
+        "water-damage"
+      ],
+      "why": "A pin-type meter for checking wood and drywall after a leak. A high reading is a reason to call a restoration pro.",
+      "url": "https://link.amazon/B0e8cQvdh",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P102",
+      "name": "3M High Strength Small Hole Repair, All-in-One Applicator",
+      "brand": "3M",
+      "category": "Repair",
+      "useCases": [
+        "wall-wood-repair"
+      ],
+      "why": "For nail holes and small dings. Larger holes and water-damaged drywall need a proper patch.",
+      "url": "https://link.amazon/B0aG6uqaM",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P059",
+      "name": "PC-Petrifier Water-Based Wood Hardener, 16 oz",
+      "brand": "PC Products",
+      "category": "Repair",
+      "useCases": [
+        "wall-wood-repair"
+      ],
+      "why": "Firms up lightly rotted wood before filling. Fix the moisture source first, and replace wood that carries weight.",
+      "url": "https://link.amazon/B0hXCMMy2",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "P067",
+      "name": "Holikme Dryer Vent Cleaning Kit",
+      "brand": "Holikme",
+      "category": "Maintenance",
+      "useCases": [
+        "dryer-vent"
+      ],
+      "why": "A brush and rod kit for clearing lint from the vent run. Unplug the dryer and follow the kit directions.",
+      "url": "https://link.amazon/B0fNLet9j",
+      "verified": "2026-12-19"
     }
   ],
   "groups": [

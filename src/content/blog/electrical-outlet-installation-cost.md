@@ -5,6 +5,8 @@ pubDate: "2026-09-23"
 category: "electrical"
 readTime: "9 min"
 tags: ["electrical", "outlet installation", "GFCI outlet", "electrician cost", "home electrical"]
+products: ["P037"]
+productsBefore: "DIY vs. Hiring a Pro"
 ---
 
 Installing a new electrical outlet costs **$150 to $350** for a standard 120V outlet when a nearby circuit already exists. Replacing an existing outlet runs **$75 to $150**. GFCI outlets required in bathrooms and kitchens cost **$130 to $280**, and adding a 240V outlet for a dryer, EV charger, or air compressor typically runs **$300 to $800** installed. These numbers assume licensed electrician labor, which is the legal requirement in most US states for any work involving new wiring or circuit additions.

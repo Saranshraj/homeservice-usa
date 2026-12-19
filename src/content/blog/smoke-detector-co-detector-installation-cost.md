@@ -5,6 +5,8 @@ pubDate: "2026-10-27"
 category: "electrical"
 readTime: "9 min"
 tags: ["smoke detector", "carbon monoxide detector", "home safety", "fire safety", "electrical", "detector installation cost"]
+products: ["P033","P034"]
+productsBefore: "Placement Guide: Where Detectors Must Go"
 ---
 
 Professional smoke detector installation costs **$50 to $150 per unit**, including labor and the device itself. Carbon monoxide detector installation runs **$60 to $200 per unit**. If you need a whole-home system with interconnected detectors professionally installed, expect to pay **$300 to $800 for a typical 3-bedroom home**. These numbers vary quite a bit based on your home's wiring, the type of detector, and your region, so keep reading for the full breakdown.

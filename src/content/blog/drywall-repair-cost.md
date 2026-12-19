@@ -5,6 +5,8 @@ pubDate: "2026-08-18"
 category: "cost-guides"
 readTime: "9 min"
 tags: ["drywall repair cost", "drywall patch cost", "wall repair", "cost guides", "home repair"]
+products: ["P102"]
+productsBefore: "DIY Drywall Repair: When It Makes Sense (And When It Does Not)"
 ---
 
 Drywall repair typically costs **$75 to $350 for small to medium holes**, and **$350 to $1,500 or more for large sections or water-damaged walls**. If you hire a drywall contractor, expect to pay **$50 to $100 per hour for labor**. A simple nail-pop fix might cost you $75; repairing a fist-sized hole left by a doorknob usually runs $150 to $250; and replacing a full damaged wall section in a living room can easily reach $800 to $1,200 once you factor in materials, labor, texturing, and painting to match.

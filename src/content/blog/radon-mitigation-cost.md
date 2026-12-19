@@ -5,6 +5,8 @@ pubDate: "2026-08-14"
 category: "cost-guides"
 readTime: "11 min"
 tags: ["radon", "radon-mitigation", "home-safety", "cost-guide", "indoor-air-quality", "homeowner-basics"]
+products: ["P074","P075"]
+productsBefore: "Step 2: Radon Mitigation System Costs"
 ---
 
 **The short answer:** Radon mitigation costs between **$800 and $2,500** for most US homeowners, with the national average sitting around **$1,200**. Before you get there, radon testing costs **$15 to $30 for a DIY kit** or **$150 to $300 for a professional test**. If your test results come back at **4 pCi/L or higher**, the [EPA recommends immediate mitigation](https://www.epa.gov/radon/consumers-guide-radon-reduction). The good news: a properly installed mitigation system reduces indoor radon levels by up to **99%** in most homes, and the fix is more affordable than most people expect.

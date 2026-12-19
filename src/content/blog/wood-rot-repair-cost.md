@@ -5,6 +5,8 @@ pubDate: "2026-10-21"
 category: "cost-guides"
 readTime: "9 min"
 tags: ["wood rot", "rot repair", "home repair", "exterior maintenance", "carpentry", "cost guide"]
+products: ["P059"]
+productsBefore: "Can You DIY Wood Rot Repair?"
 ---
 
 Wood rot repair costs most homeowners **$300 to $2,500**, with minor surface patches running as low as $100 and extensive structural damage easily reaching $10,000 or more. If you just spotted soft, discolored, or crumbling wood somewhere on your home, you are not alone. The EPA estimates that wood decay and moisture damage affect millions of US homes every year, and the sooner you act, the smaller that bill stays.
