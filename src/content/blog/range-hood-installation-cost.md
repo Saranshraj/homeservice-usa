@@ -1,5 +1,5 @@
 ---
-title: "Range Hood Installation Cost in 2026: What Homeowners Really Pay"
+title: "Range Hood Installation Cost 2026: $200-$1,500"
 description: "A range hood installation costs $200 to $1,500 in 2026, with labor at $150 to $400. See type-by-type cost breakdowns and what drives the price up."
 pubDate: "2026-09-30"
 category: "cost-guides"

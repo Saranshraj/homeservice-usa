@@ -1,5 +1,5 @@
 ---
-title: "Smoke Detector and Carbon Monoxide Detector Installation Cost 2026"
+title: "Smoke & CO Detector Installation Cost: $50-$200 (2026)"
 description: "Smoke detector installation costs $50-$150 per unit professionally. CO detectors run $60-$200. Learn what drives costs, state laws, and when to DIY."
 pubDate: "2026-10-27"
 category: "electrical"

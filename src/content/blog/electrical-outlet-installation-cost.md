@@ -1,5 +1,5 @@
 ---
-title: "How Much Does Electrical Outlet Installation Cost in 2026?"
+title: "Outlet Installation Cost 2026: $75-$500+ by Type"
 description: "Outlet installation costs $75 to $500+ depending on type and location. GFCI outlets run $130-$280; adding a new 240V outlet can reach $800. Get real pricing here."
 pubDate: "2026-09-23"
 category: "electrical"

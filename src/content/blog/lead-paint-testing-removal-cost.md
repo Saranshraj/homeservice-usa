@@ -1,5 +1,5 @@
 ---
-title: "Lead Paint Testing and Removal Cost in 2026: What Every Homeowner Needs to Know"
+title: "Lead Paint Testing & Removal Cost 2026: $8-$15/Sq Ft"
 description: "Lead paint testing costs $200-$400 for a full home inspection; removal runs $8-$15 per sq ft. Here's what to expect, state rules, and how to stay safe."
 pubDate: "2026-09-11"
 category: "cost-guides"

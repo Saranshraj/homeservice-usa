@@ -1,5 +1,5 @@
 ---
-title: "How Much Does Carpet Installation Cost in 2026? Full Pricing Guide"
+title: "Carpet Installation Cost 2026: $3-$11 per Sq Ft"
 description: "Carpet installation costs $3 to $11 per square foot installed, or $900 to $3,300 for a typical room. See prices by carpet type, state, and what surprises homeowners most."
 pubDate: "2026-08-13"
 category: "cost-guides"
