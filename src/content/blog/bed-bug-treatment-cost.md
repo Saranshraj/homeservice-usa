@@ -5,6 +5,8 @@ pubDate: "2026-10-02"
 category: "pest-control"
 readTime: "10 min"
 tags: ["bed bugs", "pest control", "exterminator cost", "bed bug treatment", "pest removal"]
+products: ["P105"]
+productsBefore: "Can You DIY Bed Bug Treatment?"
 ---
 
 Bed bug treatment costs between **$300 and $5,000** for most US homeowners, with the national average landing around **$1,000 to $2,500** for a whole-home treatment. A single-room chemical treatment runs $300 to $600, a single-room heat treatment costs $400 to $800, and whole-home heat treatment, the gold standard that kills bugs in one visit, ranges from $2,000 to $5,000. If you have caught the infestation early and it is limited to one room, you may spend as little as $300. If the bugs have spread through multiple rooms or you have been unknowingly living with them for months, expect the higher end of that range.

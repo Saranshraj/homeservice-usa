@@ -90,6 +90,12 @@
       "label": "Seal drafts and air leaks",
       "icon": "🚪",
       "blurb": "Strips that close gaps around doors and windows so less heated or cooled air escapes."
+    },
+    {
+      "id": "bed-bugs",
+      "label": "Protect against bed bugs",
+      "icon": "🛏️",
+      "blurb": "A zippered mattress cover to use alongside proper bed bug treatment."
     }
   ],
   "products": [
@@ -481,6 +487,19 @@
       "why": "A stick-on strip for gaps around doors and windows. Measure your gap before ordering a width.",
       "url": "https://link.amazon/B08GLZ0rR",
       "asin": "B0B93JL8P8",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "P105",
+      "name": "Bed Bug Blocker Zippered Mattress Encasement, Queen",
+      "brand": "Bed Bug Blocker",
+      "category": "Pest control",
+      "useCases": [
+        "bed-bugs"
+      ],
+      "why": "A zippered cover that helps keep bed bugs out of, or trapped inside, a mattress. It does not clear an infestation on its own. Check your mattress size.",
+      "url": "https://link.amazon/B09ykBj2c",
+      "asin": "B0039YOLAE",
       "verified": "2026-12-20"
     }
   ],
