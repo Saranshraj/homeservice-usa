@@ -51,6 +51,10 @@ const cityServices = defineCollection({
     description: z.string(),
     pubDate: z.string(),
     readTime: z.string(),
+    products: z.array(z.string()).optional(),
+    productsBefore: z.string().optional(),
+    productsVariant: z.enum(['tools', 'pro', 'season', 'city']).optional(),
+    productsTitle: z.string().optional(),
   }),
 });
 

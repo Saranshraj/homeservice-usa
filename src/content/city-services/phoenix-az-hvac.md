@@ -8,7 +8,7 @@ title: "HVAC Repair and Replacement in Phoenix, AZ: 2026 Cost Guide"
 description: "Phoenix HVAC repair and replacement costs, adjusted for the highest AC-dependency climate in the US. Local system lifespan, timing, and Arizona contractor licensing."
 pubDate: "2026-07-27"
 readTime: "9 min"
-products: ["P019", "P020", "P021", "P022"]
+products: ["G-AIR-FILTERS"]
 productsBefore: "Arizona HVAC Contractor Licensing"
 ---
 
