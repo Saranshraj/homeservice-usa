@@ -78,6 +78,12 @@
       "label": "Clean the dryer vent",
       "icon": "🧹",
       "blurb": "Clear lint from the vent run behind your dryer."
+    },
+    {
+      "id": "gutter-care",
+      "label": "Clean your gutters",
+      "icon": "🍂",
+      "blurb": "A hand scoop for pulling wet leaves out of the gutter. Use a stable ladder."
     }
   ],
   "products": [
@@ -444,6 +450,19 @@
       "why": "A brush and rod kit for clearing lint from the vent run. Unplug the dryer and follow the kit directions.",
       "url": "https://link.amazon/B0fNLet9j",
       "verified": "2026-12-19"
+    },
+    {
+      "id": "P103",
+      "name": "Vivid Works Gutter Scoop",
+      "brand": "Vivid Works",
+      "category": "Maintenance",
+      "useCases": [
+        "gutter-care"
+      ],
+      "why": "A curved hand scoop for leaves and dirt. Use it from a stable ladder with someone nearby.",
+      "url": "https://link.amazon/B0fF02VkZ",
+      "asin": "B0F1ZBTQPT",
+      "verified": "2026-12-20"
     }
   ],
   "groups": [
