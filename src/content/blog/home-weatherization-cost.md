@@ -5,6 +5,8 @@ pubDate: "2026-12-16"
 category: "cost-guides"
 readTime: "9 min"
 tags: ["weatherization", "air sealing", "weatherstripping", "caulking", "energy efficiency", "insulation", "home improvement", "energy savings"]
+products: ["P104"]
+productsBefore: "Should You DIY or Hire a Pro?"
 ---
 
 Weatherizing your home costs between **$300 and $3,500** for a typical American house, with most homeowners spending around **$900 to $1,800** for a thorough job covering doors, windows, attic bypasses, and air sealing. That investment can cut your heating and cooling bills by 15 to 30 percent every year, according to the [U.S. Department of Energy](https://www.energy.gov/energysaver/weatherize/air-sealing-your-home). If you spend $2,000 a year on energy, you could save $300 to $600 annually and break even in just 3 to 6 years. Here's exactly what each piece costs and what actually moves the needle on your energy bills.

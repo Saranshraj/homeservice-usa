@@ -5,7 +5,7 @@ pubDate: "2026-10-17"
 category: "cost-guides"
 readTime: "10 min"
 tags: ["home energy audit", "energy efficiency", "cost guide", "utility savings", "insulation", "weatherization", "tax credits"]
-products: ["P024"]
+products: ["P024", "P104"]
 productsBefore: "How to Find a Qualified Energy Auditor"
 ---
 

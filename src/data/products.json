@@ -84,6 +84,12 @@
       "label": "Clean your gutters",
       "icon": "🍂",
       "blurb": "A hand scoop for pulling wet leaves out of the gutter. Use a stable ladder."
+    },
+    {
+      "id": "air-sealing",
+      "label": "Seal drafts and air leaks",
+      "icon": "🚪",
+      "blurb": "Strips that close gaps around doors and windows so less heated or cooled air escapes."
     }
   ],
   "products": [
@@ -462,6 +468,19 @@
       "why": "A curved hand scoop for leaves and dirt. Use it from a stable ladder with someone nearby.",
       "url": "https://link.amazon/B0fF02VkZ",
       "asin": "B0F1ZBTQPT",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "P104",
+      "name": "Holikme Weather Stripping Door Seal, 1.8 Inch x 33 Feet, 2 Rolls",
+      "brand": "Holikme",
+      "category": "Maintenance",
+      "useCases": [
+        "air-sealing"
+      ],
+      "why": "A stick-on strip for gaps around doors and windows. Measure your gap before ordering a width.",
+      "url": "https://link.amazon/B08GLZ0rR",
+      "asin": "B0B93JL8P8",
       "verified": "2026-12-20"
     }
   ],

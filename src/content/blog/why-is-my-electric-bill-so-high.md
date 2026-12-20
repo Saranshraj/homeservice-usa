@@ -5,7 +5,7 @@ pubDate: "2026-10-14"
 category: "electrical"
 readTime: "10 min"
 tags: ["electric bill", "high electricity costs", "energy savings", "HVAC efficiency", "phantom load", "electricity tips"]
-products: ["P024"]
+products: ["P024", "P104"]
 productsBefore: "2. Phantom Loads from Electronics and Appliances"
 ---
 
