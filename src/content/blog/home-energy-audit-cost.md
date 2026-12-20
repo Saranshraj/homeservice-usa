@@ -5,6 +5,8 @@ pubDate: "2026-10-17"
 category: "cost-guides"
 readTime: "10 min"
 tags: ["home energy audit", "energy efficiency", "cost guide", "utility savings", "insulation", "weatherization", "tax credits"]
+products: ["P024"]
+productsBefore: "How to Find a Qualified Energy Auditor"
 ---
 
 A professional home energy audit costs **$150 to $800**, with most homeowners across the US paying **$300 to $500** for a thorough assessment. If your utility company offers a subsidized or free audit, you could pay as little as $0 to $100. The audit typically takes 2 to 4 hours and pinpoints exactly where your home is losing energy and costing you money every month.

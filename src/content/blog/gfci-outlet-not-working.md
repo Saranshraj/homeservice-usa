@@ -5,6 +5,8 @@ pubDate: "2026-11-10"
 category: "electrical"
 readTime: "8 min"
 tags: ["gfci outlet", "electrical troubleshooting", "outlet not working", "bathroom outlet", "electrical safety"]
+products: ["P037"]
+productsBefore: "7 Reasons a GFCI Outlet Will Not Reset"
 ---
 
 If your GFCI outlet stopped working, the fix is often as simple as pressing the small RESET button on the face of the outlet. About 80% of GFCI problems are solved in under 30 seconds this way, with no tools and no cost. If pressing RESET does not restore power, one of seven specific causes is almost certainly behind it, and this guide walks you through diagnosing and fixing each one.

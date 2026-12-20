@@ -5,6 +5,8 @@ pubDate: "2026-10-12"
 category: "roofing"
 readTime: "9 min"
 tags: ["roof flashing", "roof repair", "chimney flashing", "roofing cost", "roof leak"]
+products: ["P069"]
+productsBefore: "How Flashing Repair Fits Into a Full Roof Repair Quote"
 ---
 
 Roof flashing repair costs **$200 to $900** for a typical job, though chimney flashing or extensive step flashing replacement can run $500 to $1,500. If a roofer finds the metal is simply separated or needs resealing, you might get away with a $150 to $300 patch. Ignoring damaged flashing is one of the fastest ways to turn a $300 repair into a $5,000 water damage nightmare, so if your roofer flagged it on an inspection, this is one repair worth scheduling soon.

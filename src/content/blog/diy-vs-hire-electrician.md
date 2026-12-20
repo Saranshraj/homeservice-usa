@@ -5,6 +5,8 @@ pubDate: "2026-10-06"
 category: "electrical"
 readTime: "11 min"
 tags: ["electrical", "diy", "electrician", "home safety", "electrical permits", "wiring", "hiring a pro"]
+products: ["P037"]
+productsBefore: "What You Should Never DIY"
 ---
 
 For most basic electrical jobs, the line between safe DIY and "call a licensed electrician" comes down to one question: does the work require opening your main electrical panel or adding a new circuit? Replacing a light fixture, swapping out a standard outlet, or installing a ceiling fan on existing wiring are all legal DIY tasks in most states and cost you $15 to $300 in parts. Anything involving your breaker panel, new wire runs through walls, or service upgrades requires a licensed electrician and a permit, and those jobs run $300 to $4,500 depending on scope. Getting that distinction wrong can void your homeowner's insurance, fail a home inspection, or, in the worst cases, cause a house fire.

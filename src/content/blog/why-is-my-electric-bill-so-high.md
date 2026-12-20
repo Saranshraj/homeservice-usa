@@ -5,6 +5,8 @@ pubDate: "2026-10-14"
 category: "electrical"
 readTime: "10 min"
 tags: ["electric bill", "high electricity costs", "energy savings", "HVAC efficiency", "phantom load", "electricity tips"]
+products: ["P024"]
+productsBefore: "2. Phantom Loads from Electronics and Appliances"
 ---
 
 If your electric bill jumped unexpectedly, the most common culprits are a failing HVAC system (which can add $50 to $200 per month), an old water heater, or appliances left in standby mode. Most homeowners can cut $30 to $150 off their monthly bill with a few targeted fixes, some of which cost nothing at all.

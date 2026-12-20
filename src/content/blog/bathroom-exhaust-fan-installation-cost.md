@@ -5,6 +5,8 @@ pubDate: "2026-09-06"
 category: "electrical"
 readTime: "8 min"
 tags: ["bathroom exhaust fan", "bathroom ventilation", "electrical", "humidity control", "mold prevention", "bathroom remodel"]
+products: ["P069"]
+productsBefore: "Signs Your Existing Fan Needs Replacing"
 ---
 
 Installing a bathroom exhaust fan runs **$150 to $550** for most homeowners when you include both the fan unit and professional labor. A basic replacement fan in an existing location lands at $150 to $250, while adding a brand-new fan with a new ceiling box, dedicated circuit, and exterior vent runs $300 to $550 or more. If you go for a combination fan with a heater or Bluetooth speaker, expect $400 to $700 installed. Labor alone typically costs $75 to $200 depending on your region and the complexity of the job.

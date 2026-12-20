@@ -5,6 +5,8 @@ pubDate: "2026-08-30"
 category: "hvac"
 readTime: "10 min"
 tags: ["smart thermostat", "hvac", "cost-guide", "energy-efficiency", "smart home", "home-improvement"]
+products: ["P024"]
+productsBefore: "The C-Wire Question: Why It Matters So Much"
 ---
 
 **The short answer:** Installing a smart thermostat costs **$150 to $450** for most US homeowners when you hire a professional, including the device and labor. The thermostat itself runs **$100 to $300** depending on the brand and features, while a licensed HVAC technician or electrician typically charges **$50 to $150** for the installation visit. If your HVAC system already has a common wire (C-wire), a DIY installation takes about 30 minutes and costs nothing beyond the device. If you need a C-wire adapter or a new wire run, expect to add **$50 to $200** to the total.
